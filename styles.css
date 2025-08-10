@@ -1,0 +1,38 @@
+
+/* styles.css - simple responsive styling */
+:root{
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --accent:#0b5ed7;
+  --muted:#6b7280;
+  --pad:18px;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a; line-height:1.6}
+.container{max-width:980px; margin:28px auto; padding:0 18px}
+.header{display:flex;align-items:center;justify-content:space-between; gap:18px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6f9cff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+.nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+.hero{background:linear-gradient(180deg, rgba(11,94,215,0.08), rgba(11,94,215,0.02)); padding:28px;border-radius:16px;margin-top:18px;display:flex;gap:20px;align-items:center}
+.hero .left{flex:1}
+.hero h1{margin:0;font-size:28px}
+.hero p{margin:8px 0;color:var(--muted)}
+.cta{display:inline-block;margin-top:10px;padding:10px 16px;background:var(--accent);color:white;border-radius:10px;text-decoration:none;font-weight:700}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(11,94,215,0.06)}
+.section-title{font-size:20px;margin:8px 0 12px 0}
+.top10-item{margin-bottom:12px}
+.top10-item h3{margin:6px 0}
+.footer{margin:28px 0;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+.content{margin-top:18px}
+.article p{margin:10px 0}
+.list{padding-left:18px}
+
+@media (max-width:640px){
+  .header{flex-direction:column;align-items:flex-start}
+  .hero{flex-direction:column;align-items:flex-start}
+}
